@@ -1,0 +1,8 @@
+{
+  "rows": 80000,
+  "sources": {
+    "R_100": "deriv",
+    "R_75": "deriv"
+  },
+  "ticks_per_symbol": 40000
+}

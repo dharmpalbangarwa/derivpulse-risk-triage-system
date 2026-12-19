@@ -1,0 +1,41 @@
+{
+  "feature_names": [
+    "log_return",
+    "rv_20",
+    "vol_ratio",
+    "drawdown_15m",
+    "loss_streak"
+  ],
+  "rows": {
+    "train": 47808,
+    "calibration": 15816,
+    "test": 15816
+  },
+  "embargo_ticks": 60,
+  "target_horizon_ticks": 60,
+  "target_definition": "future_max_drawdown_60 >= pooled_train_q95_drawdown_15m",
+  "risk_barrier_quantile": 0.95,
+  "risk_barrier_pooled": 1.300319048295691,
+  "risk_barriers": {
+    "R_100": 1.300319048295691,
+    "R_75": 1.300319048295691
+  },
+  "train_positive_rate": 0.07536395582329317,
+  "cal_positive_rate": 0.09174253920080931,
+  "test_positive_rate": 0.08535660091047041,
+  "test_routine_exit_rate": 0.9339908952959028,
+  "uncalibrated_ece_10bin_test": 0.06306408395727131,
+  "ece_10bin_test": 0.008940714519314528,
+  "ece_target": 0.03,
+  "ece_target_met": true,
+  "brier_test": 0.017580313608050346,
+  "base_rate_brier_test": 0.07817070454731938,
+  "brier_beats_base_rate": true,
+  "raw_roc_auc_test": 0.9934760946484988,
+  "roc_auc_test": 0.9932070346303721,
+  "train_seconds": 0.9068865000008373,
+  "sources": {
+    "R_100": "deriv",
+    "R_75": "deriv"
+  }
+}

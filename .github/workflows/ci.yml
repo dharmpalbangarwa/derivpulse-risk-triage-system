@@ -1,0 +1,19 @@
+name: derivpulse-ci
+on:
+  push:
+  pull_request:
+jobs:
+  policy-evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install backend dependencies
+        run: pip install -r backend/requirements.txt
+      - name: Verify calibrated model artifact
+        run: test -f ml/artifacts/risk_model.joblib
+      - name: Run deterministic security and replay evals
+        run: pytest evals/test_evals.py -v

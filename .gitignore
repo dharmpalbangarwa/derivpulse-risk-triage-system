@@ -1,0 +1,29 @@
+﻿# Secrets (never commit)
+.env
+.env.*
+!**/.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Runtime SQLite databases & checkpoints
+backend/artifacts/
+*.db
+*.db-shm
+*.db-wal
+
+# OS / Editor clutter
+desktop.ini
+Thumbs.db
+.DS_Store
