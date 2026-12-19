@@ -1,5 +1,8 @@
 # DerivPulse
+**Live Demo:** [derivpulse-risk-triage-system.vercel.app](https://derivpulse-risk-triage-system.vercel.app)  
+**Backend Health:** [derivpulse-risk-triage-system.onrender.com/api/health](https://derivpulse-risk-triage-system.onrender.com/api/health)
 
+> *Note: The FastAPI backend runs on Render's free tier and spins down after 15 minutes of inactivity. If live ticks take ~30–50 seconds to appear on first load, wait briefly and refresh once.*
 Production-oriented autonomous risk triage and a deterministic policy firewall for Deriv's public 24/7 Synthetic Indices feed (`R_75`, `R_100`). Python owns ingestion, calibrated inference, LangGraph checkpoints, financial authority, and SQLite evidence. Next.js provides the live operations console.
 
 > **Demo execution only.** The executor simulates demo-account actions and never places a real order. The LLM cannot access `DERIV_DEMO_TOKEN` and cannot call the executor itself. The browser's offline mode is explicitly labeled **Safety replay**: it uses causal synthetic ticks and a heuristic probability, not the XGBoost artifact or an LLM.
